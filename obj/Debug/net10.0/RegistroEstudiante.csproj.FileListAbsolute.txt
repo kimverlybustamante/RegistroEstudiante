@@ -1,0 +1,14 @@
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\bin\Debug\net10.0\RegistroEstudiante.exe
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\bin\Debug\net10.0\RegistroEstudiante.deps.json
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\bin\Debug\net10.0\RegistroEstudiante.runtimeconfig.json
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\bin\Debug\net10.0\RegistroEstudiante.dll
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\bin\Debug\net10.0\RegistroEstudiante.pdb
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\obj\Debug\net10.0\RegistroEstudiante.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\obj\Debug\net10.0\RegistroEstudiante.AssemblyInfoInputs.cache
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\obj\Debug\net10.0\RegistroEstudiante.AssemblyInfo.cs
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\obj\Debug\net10.0\RegistroEstudiante.csproj.CoreCompileInputs.cache
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\obj\Debug\net10.0\RegistroEstudiante.dll
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\obj\Debug\net10.0\refint\RegistroEstudiante.dll
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\obj\Debug\net10.0\RegistroEstudiante.pdb
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\obj\Debug\net10.0\RegistroEstudiante.genruntimeconfig.cache
+C:\Users\DELL 5\OneDrive\Desktop\RegistroEstudiante\obj\Debug\net10.0\ref\RegistroEstudiante.dll
